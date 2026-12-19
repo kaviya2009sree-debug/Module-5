@@ -44,7 +44,7 @@ d = Derived()
 print("Sum:", d.Summation(a, b))
 print("Difference:", d.Subtraction(a, b))
 print("Division:", d.Division(a, b))
-``
+```
 ## Output Example
 <img width="321" height="158" alt="image" src="https://github.com/user-attachments/assets/15ebc86a-c441-436c-87c9-0d60b9edc759" />
 
