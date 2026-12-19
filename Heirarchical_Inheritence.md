@@ -96,5 +96,6 @@ pat.getPatientDetails()
 ## Sample Output
 
 <img width="247" height="597" alt="image" src="https://github.com/user-attachments/assets/88e22230-3e9e-4c68-aab9-85390178cb9c" />
+
 ## Result
 Thus, the Python program to implement hierarchical inheritance with Employee and Patient classes derived from the Details class was written and executed successfully.
