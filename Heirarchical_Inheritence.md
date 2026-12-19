@@ -31,6 +31,70 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+```
+ class Details:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def getName(self):
+        return self.name
+
+    def getAge(self):
+        return self.age
+
+
+class Employee(Details):
+    def __init__(self, name, age, employee_id, department):
+        super().__init__(name, age)
+        self.employee_id = employee_id
+        self.department = department
+
+    def getEmployeeDetails(self):
+        print("Employee Details")
+        print("Name:", self.getName())
+        print("Age:", self.getAge())
+        print("Employee ID:", self.employee_id)
+        print("Department:", self.department)
+
+
+class Patient(Details):
+    def __init__(self, name, age, patient_id, disease):
+        super().__init__(name, age)
+        self.patient_id = patient_id
+        self.disease = disease
+
+    def getPatientDetails(self):
+        print("Patient Details")
+        print("Name:", self.getName())
+        print("Age:", self.getAge())
+        print("Patient ID:", self.patient_id)
+        print("Disease:", self.disease)
+
+
+# Employee input
+print("Enter employee details")
+n = input("Name: ")
+a = int(input("Age: "))
+eid = input("Employee ID: ")
+dept = input("Department: ")
+emp = Employee(n, a, eid, dept)
+
+# Patient input
+print("Enter patient details")
+n = input("Name: ")
+a = int(input("Age: "))
+pid = input("Patient ID: ")
+dis = input("Disease: ")
+pat = Patient(n, a, pid, dis)
+
+print()
+emp.getEmployeeDetails()
+print()
+pat.getPatientDetails()
+```
 ## Sample Output
 
+<img width="247" height="597" alt="image" src="https://github.com/user-attachments/assets/88e22230-3e9e-4c68-aab9-85390178cb9c" />
+## Result
+Thus, the Python program to implement hierarchical inheritance with Employee and Patient classes derived from the Details class was written and executed successfully.
